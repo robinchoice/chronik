@@ -279,3 +279,4 @@
 {"at": "2026-12-02 12:15", "repo": "pleasance", "kind": "milestone", "title": "Neuer Markenkern „Software, die dir gehört.“, pleasance.org beginnt damit", "big": true, "public": true, "en": "I gave Pleasance its brand core, “Software that's yours.”, and the website now leads with it"}
 {"at": "2026-12-02 23:00", "repo": "kontor", "kind": "milestone", "title": "Etappe rechnet mit Music Hub, Savor und Songgate als Umsatzquellen, Döner bekommt keine Zeit mehr", "big": true}
 {"at": "2026-12-14 14:30", "repo": "songgate", "kind": "milestone", "title": "Songgate wandelt Playlists um: Songliste mit Links auf einem Zieldienst, ohne Login, in Web, App und CLI"}
+{"at": "2026-12-14 17:12", "repo": "kontor", "kind": "milestone", "title": "Grist läuft auf VPS 3 als Inventar, nur im Tailnet, mit Gitea-Login"}
