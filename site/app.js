@@ -31,7 +31,7 @@ const BAND = ["#F2545B", "#FB8C45", "#F2C14E", "#6CCF8E", "#46BFE0", "#8E92F8", 
 const INFRA = "kontor";
 
 let lang = localStorage.getItem("lang") || (navigator.language.startsWith("de") ? "de" : "en");
-let D;
+let D, evByDay, commitsByDay;
 const st = { filter: "all", days: 30, range: "weeks", mark: null, month: null, sel: null };
 const t = k => T[lang][k];
 const loc = () => (lang === "de" ? "de-DE" : "en-GB");
@@ -49,7 +49,13 @@ const href = p => `#timeline/${encodeURIComponent(p)}`;
 const proj = p => D.projects[p];
 const color = p => proj(p).color === "band" ? BAND[6] : proj(p).color || "#5E5E66";
 const fill = p => proj(p).color === "band" ? `linear-gradient(90deg,${BAND.join(",")})` : proj(p).color || "#5E5E66";
-const commits = d => Object.values(D.heat).reduce((s, h) => s + (h[d] || 0), 0);
+const commits = d => commitsByDay[d] || 0;
+// events and commit totals per day, built once on load so the calendar does not rescan all of them per cell
+function index() {
+  evByDay = {}, commitsByDay = {};
+  for (const e of D.events) (evByDay[e.at.slice(0, 10)] ||= []).push(e);
+  for (const h of Object.values(D.heat)) for (const [d, n] of Object.entries(h)) commitsByDay[d] = (commitsByDay[d] || 0) + n;
+}
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
 let gid = 0;
@@ -145,13 +151,13 @@ function calendar() {
     <h2>${fmt(first, { month: "long", year: "numeric" })}</h2><button class="ghost" data-month="1">›</button></div><div class="cal-body"><div><div class="grid">`;
   h += cells.slice(0, 7).map(d => `<div class="wdh">${fmt(d, { weekday: "short" })}</div>`).join("");
   for (const d of cells) {
-    const evs = D.events.filter(e => e.at.startsWith(d));
+    const evs = evByDay[d] || [];
     h += `<button class="cell ${d.slice(0, 7) !== st.month ? "out" : ""} ${st.sel === d ? "sel" : ""}" data-day="${d}">
       <span class="heat" style="opacity:${((commits(d) / max) * 0.28).toFixed(3)}"></span><span class="n ${d === now ? "today" : ""}">${toDate(d).getUTCDate()}</span>
       ${evs.filter(e => e.kind === "birth").map(e => `<span class="bn">${tile(e.repo, 16)}<span>${esc(proj(e.repo).name)}</span></span>`).join("")}
       <span class="dots">${evs.filter(e => e.kind !== "birth").map(e => `<span class="dot" style="background:${fill(e.repo)}"></span>`).join("")}</span></button>`;
   }
-  const sel = D.events.filter(e => e.at.startsWith(st.sel));
+  const sel = evByDay[st.sel] || [];
   h += `</div></div><div class="detail"><h3>${fmt(st.sel, { weekday: "long", day: "numeric", month: "long" })}</h3>
     <div class="muted" style="margin-bottom:10px">${t("commits")(commits(st.sel))}</div>${sel.length ? eventList(sel) : `<div class="muted">${t("nothingDay")}</div>`}</div></div>`;
   return h;
@@ -188,4 +194,4 @@ document.addEventListener("click", ev => {
 });
 document.addEventListener("change", ev => { if (ev.target.id === "proj") location.hash = ev.target.value ? href(ev.target.value) : "#timeline"; });
 addEventListener("hashchange", () => { st.filter = "all"; st.days = 30; scrollTo(0, 0); render(); });
-fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => { D = d; render(); });
+fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => { D = d; index(); render(); });

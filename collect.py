@@ -75,15 +75,21 @@ def collect(dev, here):
             projects[key] = {"name": info.get("name", key), "color": info.get("color"), "born": info["born"], "first": info.get("bornNote", ""), "commits": 0}
             events.append({"at": info["born"], "repo": key, "kind": "birth", "title": projects[key]["first"], "big": True})
 
+    # releases from git by repo and tag, so a curated release finds its tag without scanning all events
+    releases = {}
+    for x in events:
+        if x.get("tag"):
+            releases.setdefault((x["repo"], x["tag"]), x)
+
     for e in milestones:
         e.setdefault("kind", "milestone")
         e["big"] = bool(e.get("big"))
         # a curated release names a tag and only adds a description to the release from git
         if e.get("tag"):
-            tagged = [x for x in events if x.get("tag") == e["tag"] and x["repo"] == e["repo"]]
+            tagged = releases.get((e["repo"], e["tag"]))
             if not tagged:
                 raise ValueError(f'milestones.jsonl: no tag {e["tag"]} in {e["repo"]}')
-            tagged[0].update(title=f'{e["tag"]} – {e["title"]}', big=e["big"] or tagged[0]["big"])
+            tagged.update(title=f'{e["tag"]} – {e["title"]}', big=e["big"] or tagged["big"])
         elif e["repo"] in projects:
             events.append(e)
         else:

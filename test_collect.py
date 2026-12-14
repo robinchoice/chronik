@@ -66,6 +66,13 @@ class CollectTest(unittest.TestCase):
         releases = [e for e in self.collect()["events"] if e["kind"] == "release"]
         self.assertEqual([(e["title"], e["big"]) for e in releases], [("v1.0.0 – Erstes Release", True)])
 
+    def test_release_note_only_describes_the_tag_of_its_repo(self):
+        repo(self.dev, "ok", tag="v1.0.0")
+        repo(self.dev, "other", tag="v1.0.0")
+        (self.tmp / "milestones.jsonl").write_text(note(kind="release", tag="v1.0.0", title="Erstes Release"))
+        releases = {e["repo"]: e["title"] for e in self.collect()["events"] if e["kind"] == "release"}
+        self.assertEqual(releases, {"ok": "v1.0.0 – Erstes Release", "other": "v1.0.0"})
+
     def test_milestone_of_unknown_repo_aborts(self):
         repo(self.dev, "ok")
         (self.tmp / "milestones.jsonl").write_text(note(repo="okk", title="Vertippt"))
