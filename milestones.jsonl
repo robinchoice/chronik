@@ -280,3 +280,16 @@
 {"at": "2026-12-02 23:00", "repo": "kontor", "kind": "milestone", "title": "Etappe rechnet mit Music Hub, Savor und Songgate als Umsatzquellen, Döner bekommt keine Zeit mehr", "big": true}
 {"at": "2026-12-14 14:30", "repo": "songgate", "kind": "milestone", "title": "Songgate wandelt Playlists um: Songliste mit Links auf einem Zieldienst, ohne Login, in Web, App und CLI"}
 {"at": "2026-12-14 17:12", "repo": "kontor", "kind": "milestone", "title": "Grist läuft auf VPS 3 als Inventar, nur im Tailnet, mit Gitea-Login"}
+{"at": "2026-12-15 14:38", "repo": "kontor", "kind": "milestone", "title": "Codex und Claude prüfen nachts gegenseitig ihre Befehle und Ausgaben", "big": true}
+{"at": "2026-12-15 18:41", "repo": "doenerapp", "kind": "milestone", "title": "Döner findet Läden nach Stadt und unterstützt Pasta-Bewertungen"}
+{"at": "2026-12-15 19:40", "repo": "savor", "kind": "milestone", "title": "Savor bietet zwei Cohere-Modelle für die Spracheingabe an"}
+{"at": "2026-12-16 12:12", "repo": "songgate", "kind": "milestone", "title": "Songgate öffnet die Registrierung", "big": true}
+{"at": "2026-12-16 19:39", "repo": "songgate", "kind": "milestone", "title": "Songgate und 359 Records stellen ihren Code unter die AGPLv3"}
+{"at": "2026-12-16 19:55", "repo": "savor", "kind": "milestone", "title": "Pi und fx arbeiten in Savor mit eigenen Freigaben und fortsetzbaren Sitzungen", "big": true}
+{"at": "2026-12-16 19:57", "repo": "savor", "kind": "milestone", "title": "Astra beantwortet eigenständige Fragen direkt für Codex und Pi"}
+{"at": "2026-12-17 13:29", "repo": "musichub-sync", "kind": "milestone", "title": "Music Hub Sync zeigt falsch einsortierte Audiodateien und ausstehende Uploads an"}
+{"at":"2026-12-18 16:48","repo":"kontor","kind":"milestone","title":"Vor dem Entwurf neuer Funktionen gehört der Abgleich mit den REA-Funktionskarten zum Standard"}
+{"at":"2026-12-18 17:03","repo":"musichub-plugin","kind":"milestone","title":"Das DAW-Plugin kann Bounces über den Sync-Ordner hochladen lassen"}
+{"at":"2026-12-18 17:56","repo":"musichub-sync","kind":"milestone","title":"Sync verknüpft Songordner und teilt ausgewählte Logic-Projektstände","big":true}
+{"at":"2026-12-18 18:17","repo":"music-hub","kind":"milestone","title":"Music Hub bietet neben dem Original auch MP3-Downloads an"}
+{"at":"2026-12-18 18:57","repo":"music-hub","kind":"milestone","title":"Music Hub und Sync übertragen Logic-Projekte bis 8 GiB in Teilen","big":true}
