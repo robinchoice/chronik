@@ -55,6 +55,16 @@ class CollectTest(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             self.collect()
 
+    def test_git_directory_without_repository_is_skipped(self):
+        repo(self.dev, "ok")
+        (self.dev / "admin" / ".git" / "info").mkdir(parents=True)
+        self.assertEqual(list(self.collect()["projects"]), ["ok"])
+
+    def test_missing_head_in_existing_repo_aborts(self):
+        (repo(self.dev, "broken") / ".git" / "HEAD").unlink()
+        with self.assertRaises(RuntimeError):
+            self.collect()
+
     def test_empty_repo_is_skipped(self):
         repo(self.dev, "ok")
         repo(self.dev, "empty", commit=False)

@@ -34,9 +34,12 @@ def repos(dev, named):
         if not folder.is_dir():
             continue
         for path in sorted(folder.iterdir()):
-            if path.is_symlink() or path.name.startswith((".", "_")) or not (path / ".git").exists() or path.name in seen:
+            if path.is_symlink() or path.name.startswith((".", "_")) or path.name in seen:
                 continue
             if folder.name == "_archive" and path.name not in named:
+                continue
+            dotgit = path / ".git"
+            if not (dotgit.is_file() or (dotgit / "HEAD").exists() or (dotgit / "objects").exists()):
                 continue
             seen.add(path.name)
             yield path
