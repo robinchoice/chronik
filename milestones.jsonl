@@ -293,3 +293,8 @@
 {"at":"2026-12-18 17:56","repo":"musichub-sync","kind":"milestone","title":"Sync verknüpft Songordner und teilt ausgewählte Logic-Projektstände","big":true}
 {"at":"2026-12-18 18:17","repo":"music-hub","kind":"milestone","title":"Music Hub bietet neben dem Original auch MP3-Downloads an"}
 {"at":"2026-12-18 18:57","repo":"music-hub","kind":"milestone","title":"Music Hub und Sync übertragen Logic-Projekte bis 8 GiB in Teilen","big":true}
+{"at":"2026-12-20 00:02","repo":"savor","kind":"milestone","title":"Savor aktualisiert die Ansicht nach einem Verbindungsabbruch und bei der Übergabe zwischen Geräten"}
+{"at":"2026-12-21 14:32","repo":"kontor","kind":"milestone","title":"Die eigene Suche mit SearXNG ist im Tailnet verfügbar"}
+{"at":"2026-12-21 16:07","repo":"pleasance","kind":"milestone","title":"Die neue persönliche Startseite zeigt einen ASCII-Gleiter und eine Terminalansicht","big":true}
+{"at":"2026-12-21 17:20","repo":"kontor","kind":"milestone","title":"DocuSeal läuft für elektronische Unterschriften auf dem eigenen Server"}
+{"at":"2026-12-21 21:46","repo":"kontor","kind":"move","title":"Savor, Agenten und Sicherungen ziehen vom Laptop auf die OptiPlex-VM","big":true}
