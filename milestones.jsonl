@@ -298,3 +298,5 @@
 {"at":"2026-12-21 16:07","repo":"pleasance","kind":"milestone","title":"Die neue persönliche Startseite zeigt einen ASCII-Gleiter und eine Terminalansicht","big":true}
 {"at":"2026-12-21 17:20","repo":"kontor","kind":"milestone","title":"DocuSeal läuft für elektronische Unterschriften auf dem eigenen Server"}
 {"at":"2026-12-21 21:46","repo":"kontor","kind":"move","title":"Savor, Agenten und Sicherungen ziehen vom Laptop auf die OptiPlex-VM","big":true}
+{"at":"2026-12-22 01:31","repo":"kontor","kind":"milestone","title":"Claude Code nutzt standardmäßig Opus 5.6"}
+{"at":"2026-12-22 11:23","repo":"khala","kind":"milestone","title":"Khala führt doppelte Ideen zusammen und kennzeichnet überholte Einträge"}
