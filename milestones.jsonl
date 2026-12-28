@@ -303,3 +303,4 @@
 {"at":"2026-12-23 13:34","repo":"kontor","kind":"milestone","title":"Für große Android-Builds auf dem XPS gilt in allen Projekten dieselbe Speicherprüfung"}
 {"at":"2026-12-27 13:09","repo":"savor","kind":"milestone","title":"Savor verteilt die End-to-End-Tests auf acht parallele Läufe"}
 {"at":"2026-12-27 21:13","repo":"rea","kind":"move","title":"Die gemeinsame REA-Forschung und das Journal ziehen nach Khala um"}
+{"at":"2026-12-28 23:42","repo":"kontor","kind":"milestone","title":"Agenten rufen öffentliche X-Beiträge nur einmal ab und werten sie getrennt ohne Werkzeuge aus"}
