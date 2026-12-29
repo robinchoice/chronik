@@ -304,3 +304,5 @@
 {"at":"2026-12-27 13:09","repo":"savor","kind":"milestone","title":"Savor verteilt die End-to-End-Tests auf acht parallele Läufe"}
 {"at":"2026-12-27 21:13","repo":"rea","kind":"move","title":"Die gemeinsame REA-Forschung und das Journal ziehen nach Khala um"}
 {"at":"2026-12-28 23:42","repo":"kontor","kind":"milestone","title":"Agenten rufen öffentliche X-Beiträge nur einmal ab und werten sie getrennt ohne Werkzeuge aus"}
+{"at":"2026-12-29 13:23","repo":"khala","kind":"milestone","title":"REA hält nachvollzogene Funktionsweisen in Funktionskarten fest und meldet Änderungen am Journal über GitHub"}
+{"at":"2026-12-29 13:28","repo":"khala","kind":"milestone","title":"Vor jeder neuen Khala-Idee wird geprüft, ob es schon eine passende Lösung gibt","big":true}
