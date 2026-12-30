@@ -306,3 +306,8 @@
 {"at":"2026-12-28 23:42","repo":"kontor","kind":"milestone","title":"Agenten rufen öffentliche X-Beiträge nur einmal ab und werten sie getrennt ohne Werkzeuge aus"}
 {"at":"2026-12-29 13:23","repo":"khala","kind":"milestone","title":"REA hält nachvollzogene Funktionsweisen in Funktionskarten fest und meldet Änderungen am Journal über GitHub"}
 {"at":"2026-12-29 13:28","repo":"khala","kind":"milestone","title":"Vor jeder neuen Khala-Idee wird geprüft, ob es schon eine passende Lösung gibt","big":true}
+{"at":"2026-12-30 16:35","repo":"savor","kind":"milestone","title":"Savor unterstützt manuell gestartete Gespräche mit Antigravity über ACP"}
+{"at":"2026-12-30 16:57","repo":"savor","kind":"milestone","title":"Android- und iOS-Apps lassen sich über gekoppelte Testgeräte in Savor vorab ansehen","big":true}
+{"at":"2026-12-30 18:23","repo":"savor","kind":"milestone","title":"Der Mac kann Savor als Hauptclient steuern und unabhängig vom Server aktualisiert werden"}
+{"at":"2026-12-30 20:30","repo":"doenerapp","kind":"milestone","title":"Bei Döner per Sprachbefehl mit Siri einchecken","big":true}
+{"at":"2026-12-30 20:49","repo":"musichub-sync","kind":"milestone","title":"Die Kommandozeile steuert den laufenden Sync und zeigt vor dem Verknüpfen einzelner Songordner eine Vorschau"}
