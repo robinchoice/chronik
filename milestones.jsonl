@@ -311,3 +311,4 @@
 {"at":"2026-12-30 18:23","repo":"savor","kind":"milestone","title":"Der Mac kann Savor als Hauptclient steuern und unabhängig vom Server aktualisiert werden"}
 {"at":"2026-12-30 20:30","repo":"doenerapp","kind":"milestone","title":"Bei Döner per Sprachbefehl mit Siri einchecken","big":true}
 {"at":"2026-12-30 20:49","repo":"musichub-sync","kind":"milestone","title":"Die Kommandozeile steuert den laufenden Sync und zeigt vor dem Verknüpfen einzelner Songordner eine Vorschau"}
+{"at":"2027-01-01 15:58","repo":"savor","kind":"milestone","title":"Grok Build ist in Savor wieder für manuell gestartete Gespräche verfügbar und erhält nur die dafür freigegebenen Werkzeuge"}
